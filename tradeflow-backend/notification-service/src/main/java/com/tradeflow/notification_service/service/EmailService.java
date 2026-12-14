@@ -36,10 +36,10 @@ public class EmailService {
     @Value("${sendgrid.api.key:}")
     private String sendGridApiKey;
 
-    @Value("${sendgrid.from.email:no-reply@tradeflow.hbhanot.tech}")
+    @Value("${sendgrid.from.email:no-reply@tradeflow.hardikbhanot.tech}")
     private String sendGridFromEmail;
 
-    @Value("${spring.mail.from:no-reply@tradeflow.hbhanot.tech}")
+    @Value("${spring.mail.from:no-reply@tradeflow.hardikbhanot.tech}")
     private String smtpFromEmail;
 
     @Value("${spring.mail.username:}")

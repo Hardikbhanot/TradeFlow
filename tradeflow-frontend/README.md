@@ -32,7 +32,7 @@ Create a `.env` file in `tradeflow-frontend`:
 
 ```env
 # Point to your local API Gateway or AWS production deployment
-VITE_API_BASE_URL=https://api.tradeflow.hbhanot.tech
+VITE_API_BASE_URL=https://api.tradeflow.hardikbhanot.tech
 ```
 
 *If omitted, the frontend defaults to relative paths `/` (proxy) or `http://localhost:8080`.*

@@ -142,7 +142,7 @@ public class NewsService {
             "source", "TradeFlow Intelligence",
             "time", "1h ago",
             "sentiment", "Positive",
-            "link", "https://tradeflow.hbhanot.tech"
+            "link", "https://tradeflow.hardikbhanot.tech"
         ));
         
         news.add(Map.of(
@@ -151,7 +151,7 @@ public class NewsService {
             "source", "Alpha Pulse",
             "time", "3h ago",
             "sentiment", "Positive",
-            "link", "https://tradeflow.hbhanot.tech"
+            "link", "https://tradeflow.hardikbhanot.tech"
         ));
 
         news.add(Map.of(
@@ -160,7 +160,7 @@ public class NewsService {
             "source", "Commodity Hub",
             "time", "5h ago",
             "sentiment", "Neutral",
-            "link", "https://tradeflow.hbhanot.tech"
+            "link", "https://tradeflow.hardikbhanot.tech"
         ));
 
         news.add(Map.of(
@@ -169,7 +169,7 @@ public class NewsService {
             "source", "Market Watch",
             "time", "8h ago",
             "sentiment", "Positive",
-            "link", "https://tradeflow.hbhanot.tech"
+            "link", "https://tradeflow.hardikbhanot.tech"
         ));
 
         return news;

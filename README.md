@@ -13,7 +13,7 @@
 [![Docker](https://img.shields.io/badge/Docker-Compose-2496ED.svg?style=flat&logo=docker)](https://www.docker.com/)
 [![AWS](https://img.shields.io/badge/AWS-EC2%20%7C%20S3-FF9900.svg?style=flat&logo=amazonwebservices)](https://aws.amazon.com/)
 
-[**Live Demo API**](https://api.tradeflow.hbhanot.tech) &bull; [**Architecture**](#-system-architecture) &bull; [**Microservices**](#-microservices-ecosystem) &bull; [**Getting Started**](#-quick-start) &bull; [**Production Deploy**](#-cloud--production-deployment)
+[**Live Demo API**](https://api.tradeflow.hardikbhanot.tech) &bull; [**Architecture**](#-system-architecture) &bull; [**Microservices**](#-microservices-ecosystem) &bull; [**Getting Started**](#-quick-start) &bull; [**Production Deploy**](#-cloud--production-deployment)
 
 </div>
 
@@ -201,7 +201,7 @@ Open [http://localhost:5173](http://localhost:5173) in your browser.
 
 TradeFlow is containerized and deployed on **AWS EC2 (Mumbai `ap-south-1`)**:
 
-- **Reverse Proxy**: Nginx with automated Let's Encrypt SSL (`https://api.tradeflow.hbhanot.tech`).
+- **Reverse Proxy**: Nginx with automated Let's Encrypt SSL (`https://api.tradeflow.hardikbhanot.tech`).
 - **CI/CD Pipeline**: GitHub Actions matrix workflow (`.github/workflows/backend-deploy.yml`) compiling Java 21 Spring Boot artifacts, pushing container images to GitHub Container Registry (`ghcr.io`), and auto-deploying via SSH.
 - **Disaster Recovery**: Automated nightly cron script (`backup-databases.sh`) dumping PostgreSQL databases, applying gzip compression, and syncing to dedicated **AWS S3** storage (`s3://tradeflow-backups-hbhanot`).
 
@@ -220,7 +220,7 @@ TradeFlow is containerized and deployed on **AWS EC2 (Mumbai `ap-south-1`)**:
 
 **Hardik Bhanot**  
 - GitHub: [@Hardikbhanot](https://github.com/Hardikbhanot)
-- Portfolio: [hbhanot.tech](https://hbhanot.tech)
+- Portfolio: [hardikbhanot.tech](https://hardikbhanot.tech)
 
 ---
 *License: MIT*

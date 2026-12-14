@@ -122,7 +122,7 @@ public class UpstoxAuthController {
                         // Redirect back to frontend dashboard
                         String frontendUrl = redirectUri.contains("localhost") 
                             ? "http://localhost:5173/dashboard" 
-                            : "https://tradeflow.hbhanot.tech/dashboard";
+                            : "https://tradeflow.hardikbhanot.tech/dashboard";
 
                         return ResponseEntity.status(HttpStatus.FOUND)
                                 .location(java.net.URI.create(frontendUrl))

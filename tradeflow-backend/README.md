@@ -73,7 +73,7 @@ SMTP_HOST=smtp.smtp2go.com
 SMTP_PORT=2525
 SMTP_USERNAME=tradeflow-smtp
 SMTP_PASSWORD=your_smtp_password
-SMTP_FROM=no-reply@hbhanot.tech
+SMTP_FROM=no-reply@hardikbhanot.tech
 SENDGRID_API_KEY=your_optional_fallback_key
 
 # Upstox & AI
