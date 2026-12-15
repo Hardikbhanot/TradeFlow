@@ -1,9 +1,10 @@
 import { useEffect, useCallback, useRef, useState } from 'react';
 import { Client } from '@stomp/stompjs';
 import SockJS from 'sockjs-client';
+import { resolveApiBaseUrl } from '../api/axios';
 
 const getSocketUrl = () => {
-    const baseUrl = import.meta.env.VITE_API_BASE_URL || 'http://localhost:8080';
+    const baseUrl = resolveApiBaseUrl('http://localhost:8080');
     // Remove trailing slash if present
     const cleanBaseUrl = baseUrl.replace(/\/$/, '');
     return `${cleanBaseUrl}/api/v1/market/ws`;

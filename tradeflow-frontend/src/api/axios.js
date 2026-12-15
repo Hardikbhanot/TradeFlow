@@ -19,8 +19,19 @@ function hasExpired(token) {
     }
 }
 
+export function resolveApiBaseUrl(fallback = '/') {
+    const envUrl = import.meta.env.VITE_API_BASE_URL;
+    if (envUrl && envUrl.includes('api.tradeflow.hbhanot.tech')) {
+        return envUrl.replace('api.tradeflow.hbhanot.tech', 'api.tradeflow.hardikbhanot.tech');
+    }
+    if (!envUrl && typeof window !== 'undefined' && window.location.hostname.endsWith('hardikbhanot.tech')) {
+        return 'https://api.tradeflow.hardikbhanot.tech';
+    }
+    return envUrl || fallback;
+}
+
 const api = axios.create({
-    baseURL: import.meta.env.VITE_API_BASE_URL || '/',
+    baseURL: resolveApiBaseUrl('/'),
 });
 
 
