@@ -16,6 +16,7 @@ import jakarta.mail.internet.MimeMessage;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 import org.springframework.beans.factory.annotation.Value;
+import org.springframework.mail.MailException;
 import org.springframework.mail.javamail.JavaMailSender;
 import org.springframework.mail.javamail.MimeMessageHelper;
 import org.springframework.stereotype.Service;
@@ -88,8 +89,8 @@ public class EmailService {
             mailSender.send(message);
             log.info("Successfully sent email to {} via SMTP", to);
             return true;
-        } catch (MessagingException ex) {
-            log.error("Failed to send email via SMTP", ex);
+        } catch (MessagingException | MailException ex) {
+            log.error("Failed to send email via SMTP: {}", ex.getMessage(), ex);
             return false;
         }
     }
