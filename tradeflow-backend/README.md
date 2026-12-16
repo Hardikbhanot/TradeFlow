@@ -75,6 +75,7 @@ SMTP_USERNAME=tradeflow-smtp
 SMTP_PASSWORD=your_smtp_password
 SMTP_FROM=no-reply@hardikbhanot.tech
 SENDGRID_API_KEY=your_optional_fallback_key
+SENDGRID_FROM_EMAIL=no-reply@hardikbhanot.tech
 
 # Upstox & AI
 UPSTOX_API_KEY=your_key
